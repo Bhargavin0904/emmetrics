@@ -1,0 +1,43 @@
+/* Testimonials carousel */
+.testimonials-panel {
+  padding: 40px 28px;
+  background: linear-gradient(180deg, #f8fbfc, #ffffff);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.testimonials-heading { font-size: 2.2rem; letter-spacing: 1px; color: #123040; margin: 6px 0 28px }
+
+.testimonials-inner { display: flex; align-items: center; justify-content: center; gap: 20px; position: relative }
+
+.testi-arrow { background: transparent; border: none; font-size: 2.6rem; color: rgba(16,32,48,0.6); width: 56px; height: 56px; cursor: pointer }
+.testi-arrow.left { transform: translateX(-6px) }
+.testi-arrow.right { transform: translateX(6px) }
+
+.testi-card { max-width: 820px; padding: 6px 28px; }
+
+.testi-quote { font-size: 1.1rem; line-height: 1.8; color: #0f374b; margin: 0 0 18px }
+
+.testi-profile { display: flex; gap: 14px; align-items: center; justify-content: center }
+.testi-profile img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; box-shadow: 0 6px 20px rgba(16,32,48,0.06) }
+
+.testi-role { font-weight: 800; color: #0a445e }
+.testi-name { color: #475569 }
+
+.testi-dots { display: flex; gap: 10px; justify-content: center; margin-top: 20px }
+.testi-dot { width: 10px; height: 10px; border-radius: 999px; background: rgba(16,24,32,0.2); border: none; cursor: pointer }
+.testi-dot.active { background: #0a445e; transform: scale(1.06) }
+
+@media (max-width: 920px) {
+  .testimonials-panel { padding: 28px 18px }
+  .testimonials-heading { font-size: 1.8rem }
+  .testi-arrow { width: 44px; height: 44px; font-size: 2rem }
+  .testi-card { padding: 6px 12px }
+  .testi-quote { font-size: 1rem }
+}
+
+@media (max-width: 520px) {
+  .testimonials-inner { flex-direction: column }
+  .testi-arrow { position: relative; }
+  .testi-profile { flex-direction: column; gap: 8px }
+}
